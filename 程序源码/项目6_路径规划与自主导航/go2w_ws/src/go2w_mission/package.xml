@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>go2w_mission</name>
+  <version>1.0.0</version>
+  <description>Competition FSM mission controller for Unitree Go2-W autonomous delivery</description>
+  <maintainer email="george@unitree-go2w.local">george</maintainer>
+  <license>Apache-2.0</license>
+  <depend>rclpy</depend>
+  <depend>std_msgs</depend>
+  <depend>std_srvs</depend>
+  <depend>geometry_msgs</depend>
+  <depend>nav2_msgs</depend>
+  <depend>action_msgs</depend>
+  <depend>lifecycle_msgs</depend>
+  <depend>tf2_ros</depend>
+  <depend>ament_index_python</depend>
+  <export><build_type>ament_python</build_type></export>
+</package>

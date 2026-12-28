@@ -1,0 +1,60 @@
+# Unitree Go2-W 室外巡检送样应用赛场地与目标点配置
+# 坐标系定义 (map frame):
+#   场地内部边界: x in [-2.05, +2.05] m, y in [-1.45, +1.45] m (中心为竞赛 3.5m x 2.5m 核心赛区)
+#   货架A: 1.50m x 0.35m x 0.75m, 中心 (-1.25, +1.355), 前缘 y = +1.18m
+#   货架B: 1.50m x 0.35m x 0.75m, 中心 (+1.25, +1.355), 前缘 y = +1.18m, 两货架净间距 1.00m
+#   A前取货区 (1m x 1m): x in [-1.75, -0.75], y in [+0.18, +1.18]
+#   B前放货区 (1m x 1m): x in [+0.75, +1.75], y in [+0.18, +1.18]
+#   出发/终点区 (1m x 1m): x in [-0.50, +0.50], y in [-1.25, -0.25]
+
+arena:
+  geofence_x_min: -2.02
+  geofence_x_max: 2.02
+  geofence_y_min: -1.42
+  geofence_y_max: 1.42
+  chassis_half_x: 0.38
+  chassis_half_y: 0.25
+
+waypoints:
+  P0_home:
+    x: 0.0
+    y: -0.75
+    yaw: 1.5708
+  P1_shelf_a:
+    x: -1.25
+    y: 0.52
+    yaw: 1.5708
+  P2_shelf_b:
+    x: 1.25
+    y: 0.52
+    yaw: 1.5708
+  P3_return_home:
+    x: 0.0
+    y: -0.75
+    yaw: 1.5708
+
+zones:
+  home_zone:
+    x_min: -0.50
+    x_max: 0.50
+    y_min: -1.25
+    y_max: -0.25
+  pickup_zone_a:
+    x_min: -1.75
+    x_max: -0.75
+    y_min: 0.18
+    y_max: 1.18
+  dropoff_zone_b:
+    x_min: 0.75
+    x_max: 1.75
+    y_min: 0.18
+    y_max: 1.18
+
+docking:
+  target_distance: 0.55     # base_footprint 到货架前缘距离 (停靠后 y=+0.63, 前缘距货架0.17m, 整体落入1m×1m区)
+  dist_tol: 0.02            # <= 2 cm
+  angle_tol_deg: 2.0        # <= 2 deg
+  wait_seconds: 3.0         # 模拟取货/放货停留时间 (s)
+
+mission:
+  max_duration_sec: 300.0   # 5分钟比赛限时

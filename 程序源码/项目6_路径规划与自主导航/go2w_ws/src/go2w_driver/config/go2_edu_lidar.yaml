@@ -1,0 +1,5 @@
+go2w_real_slam_bridge:
+  ros__parameters:
+    robot_model: go2_edu
+    # 本机既有雷达旋转标定，单位为弧度。
+    lidar_mount_rpy: [-2.925655815, -0.116106845, -0.986111027]

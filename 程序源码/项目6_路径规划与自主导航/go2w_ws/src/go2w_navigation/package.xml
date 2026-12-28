@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>go2w_navigation</name>
+  <version>1.0.0</version>
+  <description>Nav2, SLAM Toolbox, and competition waypoints configuration for Unitree Go2-W</description>
+  <maintainer email="george@unitree-go2w.local">george</maintainer>
+  <license>Apache-2.0</license>
+  <depend>nav2_bringup</depend>
+  <depend>slam_toolbox</depend>
+  <export><build_type>ament_python</build_type></export>
+</package>

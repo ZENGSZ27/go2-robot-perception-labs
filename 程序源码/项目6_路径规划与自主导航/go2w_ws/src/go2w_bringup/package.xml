@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>go2w_bringup</name>
+  <version>1.0.0</version>
+  <description>Mapping and navigation launch files and RViz2 configuration for Unitree Go2 EDU</description>
+  <maintainer email="george@unitree-go2w.local">george</maintainer>
+  <license>Apache-2.0</license>
+  <depend>launch</depend>
+  <depend>launch_ros</depend>
+  <depend>go2w_driver</depend>
+  <exec_depend>go2_edu_description</exec_depend>
+  <exec_depend>robot_state_publisher</exec_depend>
+  <depend>go2w_perception</depend>
+  <depend>go2w_localization</depend>
+  <depend>go2w_navigation</depend>
+  <depend>go2w_docking</depend>
+  <depend>go2w_safety</depend>
+  <depend>go2w_mission</depend>
+  <depend>nav2_bringup</depend>
+  <depend>slam_toolbox</depend>
+  <exec_depend>python3-yaml</exec_depend>
+  <export><build_type>ament_python</build_type></export>
+</package>
