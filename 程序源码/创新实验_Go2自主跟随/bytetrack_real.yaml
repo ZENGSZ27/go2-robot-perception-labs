@@ -1,0 +1,8 @@
+# ByteTrack 实机多目标跟踪器参数配置（专为 Go2 EDU 360° 原地搜索优化）
+tracker_type: bytetrack        # 跟踪算法类型：ByteTrack（两阶段高低分框关联）
+track_high_thresh: 0.40        # 第一阶段高置信度人体框关联阈值
+track_low_thresh: 0.15         # 第二阶段低置信度补偿阈值（抗轻微遮挡或运动模糊）
+new_track_thresh: 0.45         # 初始化新目标轨迹的最低置信度门限
+track_buffer: 600              # 丢失轨迹记忆缓冲帧数（约 25~30 秒，完整覆盖 20 秒转圈搜索）
+match_thresh: 0.85             # 匈牙利算法匹配代价门限
+fuse_score: false              # 关闭检测分与 IoU 乘积融合，增强低分辨率画面 ID 稳定性
